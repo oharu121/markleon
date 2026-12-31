@@ -1,4 +1,4 @@
-import MarkdownIt from 'markdown-it';
+import MarkdownIt, { type MarkdownIt as MarkdownItInstance } from 'markdown-it';
 import markdownItContainer from 'markdown-it-container';
 import type { Provider } from '../types.js';
 
@@ -144,7 +144,7 @@ const QIITA_CSS = `
 }
 `;
 
-function createMarkdownIt(): MarkdownIt {
+function createMarkdownIt(): MarkdownItInstance {
   const md = new MarkdownIt({
     html: true,
     linkify: true,
